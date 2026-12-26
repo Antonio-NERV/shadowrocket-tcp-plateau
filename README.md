@@ -1,6 +1,6 @@
 # A TCP plateau near 510 with Shadowrocket on macOS
 
-**English** · [简体中文](README.zh-CN.md) · [Methods and fields](docs/METHODS.md) · [Round by round](results/rounds.csv) · [Summary](results/summary.json)
+**English** · [简体中文](README.zh-CN.md) · [Methods and fields](docs/METHODS.md) · [Round by round](results/rounds.csv) · [Summary](results/summary.json) · [DOI 10.5281/zenodo.25651829](https://doi.org/10.5281/zenodo.25651829)
 
 On one Mac running a concurrent Codex workload with Shadowrocket 2.2.93 (build 3488), a filtered count of established TCP sockets **hit 510 in 97 of 1,050 snapshots**. The count never exceeded 510 under that filter.
 
