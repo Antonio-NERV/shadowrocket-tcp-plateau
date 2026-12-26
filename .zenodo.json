@@ -1,0 +1,10 @@
+{
+  "title": "A TCP plateau near 510 with Shadowrocket on macOS",
+  "creators": [{"name": "TCP Plateau Study"}],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": ["macOS", "Shadowrocket", "TCP", "socket telemetry", "network measurement", "reproducible research"],
+  "description": "Offline Python analysis of a single Mac running a concurrent Codex workload with Shadowrocket 2.2.93. The package includes de-identified measurements, bilingual methods, figures and tests. A filtered count of established IPv4 TCP rows reached 510 in 97 of 1,050 snapshots. Including a separate upstream bucket raised the peak to 516. Across 19 paired HTTPS HEAD rounds the default path succeeded 15 times and explicit HTTP CONNECT succeeded 19 times. The observation does not establish an internal connection limit or the cause of an earlier executor interruption. The author uses the project pseudonym TCP Plateau Study. OpenAI Codex assisted with processing historical measurements, writing and running analysis and tests, plotting, drafting and translation. No new measurements were made for this publication."
+}
