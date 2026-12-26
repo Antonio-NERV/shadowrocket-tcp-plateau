@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the archived version of the software and its accompanying data."
 title: "A TCP plateau near 510 with Shadowrocket on macOS"
 type: software
+repository-code: "https://github.com/Antonio-NERV/shadowrocket-tcp-plateau"
 doi: "10.5281/zenodo.25651829"
 date-released: 2026-12-26
 version: "1.0.0"

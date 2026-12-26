@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文** · [研究方法与字段](docs/METHODS.zh-CN.md) · [逐轮数据](results/rounds.csv) · [汇总结果](results/summary.json) · [DOI 10.5281/zenodo.25651829](https://doi.org/10.5281/zenodo.25651829)
 
+[在线浏览四张表](https://huggingface.co/datasets/Antonio-Nerv/shadowrocket-tcp-plateau) · [后续 TCP 突发分析](https://github.com/Antonio-NERV/network-observatory/tree/v1.0.0/studies/bursts)
+
 一台 Mac 运行 Codex 高并发任务时，Shadowrocket 2.2.93（构建 3488）接管了部分网络流量。我们在 1,050 帧套接字快照中发现，按同一口径统计的已建立 TCP 连接数有 **97 帧恰好是 510**，一次也没有超过 510。
 
 **这组记录支持“连接数在 510 附近停滞”的观察。它无法证明 Shadowrocket 内部有 510 或 512 条硬上限。** 在相同的 509 条已建立连接下，一次请求超时，30 秒后另一次成功。单看这个数无法判断下一次请求会怎样。
